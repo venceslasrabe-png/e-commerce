@@ -1,0 +1,8 @@
+{
+  "name": "INNOMED - Fournitures Médicales & Chirurgicales",
+  "description": "INNOMED : Fournisseur biomédical de référence en équipements et consommables médicaux & chirurgicaux avec commande WhatsApp et facturation proforma.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
